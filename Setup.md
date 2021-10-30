@@ -17,12 +17,69 @@ Cepheus Patron is a tool to manage a store or a market used specifically for pri
    * Transaction by purchasing items
    * Transaction by buying supplies
 
+# Installation
+
+This project can be installed easily with a few prerequisites:
+   * PHP >= 8.0
+   * Composer >= 2.0
+
+You can acquire this project by cloning the repository from Github, or by your choice of CLI:
+Since I am much more familiar with HTTPS cloning, I will show it down here:
+Make sure that you are on the right folder by navigating with `cd`
+
+```
+   git clone https://github.com/RanaIsHere/cepheus-patron.git
+```
+
+Upon successfully cloning, navigate to the cepheus-patron project folder and do this:
+This will automatically recheck over the prerequisites within composer.json.
+
+```
+   composer update
+```
+
+Once done, you will have a Laravel project not yet capable of running, although has been installed with the prerequisites. To fully install it, you will need to copy the .env_example and generate an APP_KEY. Thankfully, this can be done with two lines of command.
+
+Run these commands separately.
+
+```
+   cp .env.example .env
+
+   php artisan key:generate
+```
+
+If needed, you will have to edit the .env files according to your needs. Otherwise, no further changes will be needed to the config files.
+
+But wait! There are still few things you need to do, and know later on.
+Check the databases section underneath for an addition of this installation section!
+Otherwise, you can run the web application by doing this command:
+
+Keep in mind that you do not need to do this, if you use Valet.
+
+```
+   php artisan serve
+```
+
 # Databases
 
 Keep in mind that the database use MySQL.
-Due to an existing Seeder within the project, and the database is generated through Laravel migration tables. It is required for the user to do this:
 
-`php artisan migrate:fresh --seed`
+Before continuing, you need to create a database with the same name value in your .env file, as an example here:
+
+```
+   DB_CONNECTION=mysql
+   DB_HOST=127.0.0.1
+   DB_PORT=3306
+   DB_DATABASE=cepheus_patron
+   DB_USERNAME=root
+   DB_PASSWORD=
+```
+
+Through your favorite tool, create a database with the same value of DB_DATABASE.
+
+Due to an existing Seeder within the project, and the tables within the database is generated through Laravel migration tables. It is required for the user to do this:
+
+```php artisan migrate:fresh --seed```
 
 Otherwise all features will not be accessible, and the website will break.
 
@@ -32,22 +89,25 @@ Due to the project integrating authentication as per the requirement of the proj
 
 Upon creating an account, the user has to log out of their current account and log into the account that they created with the specific privileges they needed.
 
-Fortunately, you can change the default admin account and even change its privilege by doing this:
+Fortunately, you can change the default admin account and even change its privilege.
+And even fortunately, you can check your favorite database manager tool to spy on which account you need for the specific privilege, so you do not need to create accounts by yourself, if you wish to. 
+
+All passwords of these accounts is 'admin' to make things simpler. You are welcome to change them in the factories folder within the database folder by a file named, 'UserFactory.php' that utilizes Faker.
 
 Within the project folder, go to the database folder and proceed to seeders folder. Within the folder is a file named 'DatabaseSeeder.php', edit it:
 
 ```
 DB::table('users')->insert([
-            'name' => 'admin',
-            'email' => 'admin@admin.com',
-            'password' => Hash::make('admin'),
-            'level' => 'ADMIN'
+   'name' => 'admin',
+   'email' => 'admin@admin.com',
+   'password' => Hash::make('admin'),
+   'level' => 'ADMIN'
 ]);
 ```
 
 Upon finishing, you must migrate the database once again by doing this:
 
-`php artisan migrate:fresh --seed`
+```php artisan migrate:fresh --seed```
 
 Feel free to try the login authentication once this is done.
 
