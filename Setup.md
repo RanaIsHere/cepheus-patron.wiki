@@ -4,7 +4,7 @@ Cepheus Patron is a tool to manage a store or a market used specifically for pri
 
 # Features
 
-1. Admin =>
+1. [Admin](https://github.com/RanaIsHere/cepheus-patron/wiki/Admin) =>
    * Register User
    * Report Printout
 2. EDP =>
