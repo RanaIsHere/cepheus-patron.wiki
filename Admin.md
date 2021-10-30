@@ -29,7 +29,7 @@ However, an Administrator are able to print out reports of profits or earnings, 
 
 Every user can access their profile dropdown by clicking on their profile image or block on the top-right of the screen. This will show either three or two options depending on their privileges, and as an administrator you can access one of them. 
 
-* Register User
+### Register User
 
 Registering user accounts are very easy. They are designed to be done after one has been hired into the hierarchy, and an admin must add the employee manually through this form in their account. Of course, there are many admins using the tool at the same time.
 
@@ -37,13 +37,13 @@ To complete the registration, the administrator must choose one of the three pri
 
 ```OPERATOR, EDP, ADMIN```
 
-* Deleting An User
+### Deleting An User
 
 If you scroll down within the Register User Page, you can see a long list within a table of each active employees. If one employees requested a deletion of their account, as an administrator, you have the privilege of accepting or declining the request.
 
 Please note that for safety reasons, passwords are shown as a hash instead of plain text.
 
-* Reports
+### Reports
 
 On the accessible navbar just below the header is two links available to the administrator. Upon clicking on the reports button, it will reveal a dropdown of reports that can be seen and can be chosen of their needs:
 
