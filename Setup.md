@@ -36,14 +36,14 @@ Fortunately, you can change the default admin account and even change its privil
 
 Within the project folder, go to the database folder and proceed to seeders folder. Within the folder is a file named 'DatabaseSeeder.php', edit it:
 
-`
+```
 DB::table('users')->insert([
             'name' => 'admin',
             'email' => 'admin@admin.com',
             'password' => Hash::make('admin'),
             'level' => 'ADMIN'
 ]);
-`
+```
 
 Upon finishing, you must migrate the database once again by doing this:
 
