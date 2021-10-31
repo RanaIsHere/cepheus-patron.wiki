@@ -28,6 +28,14 @@ Due to this nature, having an Operator is necessary to run the market/store fran
 
 # Usages
 
+An Operator is a civilian-based employee, thus their level of privilege within the system is very minimal at best, although they are very necessary and required to run the entire system through sales and supplying stocks.
+
+If an Operator clicks on their profile icon, they will only see two options, that being, settings and sign out. All privileges of Operator are only limited to the navbar below the header, in which they are:
+
+```Home, Transactions, Supply, Reports```
+
+Please make sure the data you are inputting is correct.
+
 ## Transactions
 
 There are two different types of transaction in this application, but being the first and foremost is the transaction between the market and the patrons, and this is highlighted here. To sell an item, it is necessary for the stock to be above zero and visible within the store table below.
