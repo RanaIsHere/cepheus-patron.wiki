@@ -6,15 +6,15 @@ Anda dapat melihat dokumentasi ini melalui situs web dengan melihat footer di da
 
 # Features
 
-1. [Admin](https://github.com/RanaIsHere/cepheus-patron/wiki/Admin) =>
+1. [Admin](https://github.com/RanaIsHere/cepheus-patron/wiki/Admin-Indonesia) =>
    * Register User
    * Report Printout
-2. [EDP](https://github.com/RanaIsHere/cepheus-patron/wiki/EDP) =>
+2. [EDP](https://github.com/RanaIsHere/cepheus-patron/wiki/EDP-Indonesia) =>
    * Register Patrons (members)
    * Adding Products
    * Adding Items from specific Products
    * Register Suppliers
-3. [Operator](https://github.com/RanaIsHere/cepheus-patron/wiki/Operator) =>
+3. [Operator](https://github.com/RanaIsHere/cepheus-patron/wiki/Operator-Indonesia) =>
    * Report Printout
    * Transaction by purchasing items
    * Transaction by buying supplies
