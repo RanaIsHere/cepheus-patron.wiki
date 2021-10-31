@@ -7,12 +7,12 @@ Cepheus Patron is a tool to manage a store or a market used specifically for pri
 1. [Admin](https://github.com/RanaIsHere/cepheus-patron/wiki/Admin) =>
    * Register User
    * Report Printout
-2. EDP =>
+2. [EDP](https://github.com/RanaIsHere/cepheus-patron/wiki/EDP) =>
    * Register Patrons (members)
    * Adding Products
    * Adding Items from specific Products
    * Register Suppliers
-3. Operator =>
+3. [Operator](https://github.com/RanaIsHere/cepheus-patron/wiki/Operator) =>
    * Report Printout
    * Transaction by purchasing items
    * Transaction by buying supplies
@@ -66,7 +66,7 @@ Keep in mind that the database use MySQL.
 
 Before continuing, you need to create a database with the same name value in your .env file, as an example here:
 
-```
+```php
    DB_CONNECTION=mysql
    DB_HOST=127.0.0.1
    DB_PORT=3306
@@ -92,11 +92,11 @@ Upon creating an account, the user has to log out of their current account and l
 Fortunately, you can change the default admin account and even change its privilege.
 And even fortunately, you can check your favorite database manager tool to spy on which account you need for the specific privilege, so you do not need to create accounts by yourself, if you wish to. 
 
-All passwords of these accounts is 'admin' to make things simpler. You are welcome to change them in the factories folder within the database folder by a file named, 'UserFactory.php' that utilizes Faker.
+All passwords of these accounts is 'admin' to make things simpler. You are welcome to change them in the factories folder within the database folder by a file named, `UserFactory.php` that utilizes Faker.
 
-Within the project folder, go to the database folder and proceed to seeders folder. Within the folder is a file named 'DatabaseSeeder.php', edit it:
+Within the project folder, go to the database folder and proceed to seeders folder. Within the folder is a file named `DatabaseSeeder.php`, edit it:
 
-```
+```php
 DB::table('users')->insert([
    'name' => 'admin',
    'email' => 'admin@admin.com',
