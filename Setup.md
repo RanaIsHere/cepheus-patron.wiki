@@ -103,6 +103,21 @@ And even fortunately, you can check your favorite database manager tool to spy o
 
 All passwords of these accounts is 'admin' to make things simpler. You are welcome to change them in the factories folder within the database folder by a file named, `UserFactory.php` that utilizes Faker.
 
+```php
+   public function definition()
+   {
+      return [
+         'name' => $this->faker->name(),
+         'email' => $this->faker->unique()->freeEmail(),
+         'email_verified_at' => now(),
+         'password' => Hash::make('admin'),
+         'level' => $this->faker->randomElement(['ADMIN', 'OPERATOR', 'EDP']),
+         'isDeletion' => 0,
+         'remember_token' => Str::random(10),
+      ];
+   }
+```
+
 Within the project folder, go to the database folder and proceed to seeders folder. Within the folder is a file named `DatabaseSeeder.php`, edit it:
 
 ```php
