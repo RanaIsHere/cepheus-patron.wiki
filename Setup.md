@@ -2,6 +2,8 @@
 
 Cepheus Patron is a tool to manage a store or a market used specifically for private members. Please keep in mind, however, that this tool is entirely fictional and I do not recommend using it for real life purposes. It is used as of today, specifically school projects. This documentation will be especially used for features that will have to be explained.
 
+You can view this documentation through the website by viewing the footer within the application. There is a button titled Documentation on the bottom right of the footer.
+
 # Features
 
 1. [Admin](https://github.com/RanaIsHere/cepheus-patron/wiki/Admin) =>
