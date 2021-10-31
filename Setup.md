@@ -87,7 +87,14 @@ Otherwise all features will not be accessible, and the website will break.
 
 Due to the project integrating authentication as per the requirement of the project, the user needs to login to a specific account under the privilege of an admin. This user will be required to create an account to their needs from all three privileges upon entering the Admin Account and going to their profile to register an user.
 
-Upon creating an account, the user has to log out of their current account and log into the account that they created with the specific privileges they needed.
+Upon creating an account, the user has to log out of their current account and log into the account that they created with the specific privileges they needed. By default, an admin account is available:
+
+```rust
+   Email Address : team_origin@protonmail.com
+   Password: admin
+```
+
+If you cannot login with this account, please recheck your database and tables. Please look at the section above for further information.
 
 Fortunately, you can change the default admin account and even change its privilege.
 And even fortunately, you can check your favorite database manager tool to spy on which account you need for the specific privilege, so you do not need to create accounts by yourself, if you wish to. 
